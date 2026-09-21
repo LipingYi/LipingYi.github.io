@@ -32,9 +32,13 @@ I have led multiple research projects, including the “CAST Young Talent Suppor
 
 🎓 招生信息
 ======
-**长期招收本科生和研究生（人工智能学院、新媒体学院），欢迎对联邦学习与大模型多智能体系统感兴趣的同学与我联系！（lipingyi@tju.edu.cn）**
+**长期招生，欢迎对联邦学习与大模型多智能体系统感兴趣的同学与我联系！（lipingyi@tju.edu.cn）**
 
-![2027级硕士：剩余1个名额](https://img.shields.io/badge/2027%E7%BA%A7%E7%A1%95%E5%A3%AB-%E5%89%A9%E4%BD%991%E4%B8%AA%E5%90%8D%E9%A2%9D-brightgreen?style=flat)
+- 本科生：数学、信息类相关专业
+- 硕士生：人工智能学院 ![27级硕士：剩余1个名额](https://img.shields.io/badge/27%E7%BA%A7%E7%A1%95%E5%A3%AB-%E5%89%A9%E4%BD%991%E4%B8%AA%E5%90%8D%E9%A2%9D-brightgreen?style=flat)
+- 硕士生：新媒体学院 ![26级硕士：剩余1个名额](https://img.shields.io/badge/26%E7%BA%A7%E7%A1%95%E5%A3%AB-%E5%89%A9%E4%BD%991%E4%B8%AA%E5%90%8D%E9%A2%9D-blue?style=flat)
+![27级硕士：剩余1个名额](https://img.shields.io/badge/27%E7%BA%A7%E7%A1%95%E5%A3%AB-%E5%89%A9%E4%BD%991%E4%B8%AA%E5%90%8D%E9%A2%9D-brightgreen?style=flat)
+
 
 
 <!--Research Interest
